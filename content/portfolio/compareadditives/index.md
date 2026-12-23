@@ -1,6 +1,7 @@
 ---
 title: CompareAdditives — Interactive Food Additive Catalogue
 date: "2026-12-22"
+order: 1
 description: Explore and compare 609 food additives by their use in over 817,000 food products and Google search interest.
 coverImage: ./thumb/cover.jpg
 thumbImage: ./thumb/thumb.jpg
@@ -18,4 +19,4 @@ I developed the full-stack application, including the data processing pipeline, 
 
 **Data:** Open Food Facts, Ahrefs, Codex Alimentarius
 
-[Explore the project →](https://compareadditives.com/?utm_source=chatgpt.com)
+[Explore the project →](https://compareadditives.com/)

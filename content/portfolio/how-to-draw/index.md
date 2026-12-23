@@ -1,6 +1,7 @@
 ---
 title: How to Draw — An Interactive Visualization of Global Drawing Trends
 date: "2025-01-01"
+order: 2
 description: An interactive visualization of what people around the world want to learn to draw, based on the 1,000 most popular drawing-related search queries.
 coverImage: ./thumb/cover.png
 thumbImage: ./thumb/thumb.png
@@ -14,7 +15,7 @@ The application offers three ways to explore the dataset — an illustrated grid
 
 Each drawing subject has a dedicated page featuring historical search trends, geographic distribution, comparisons with related subjects and step-by-step drawing instructions.
 
-I integrated the Ahrefs API to retrieve search data and the OpenAI API to generate illustrations and organize drawing subjects into a two-level category hierarchy. [howtodraw.art](https://howtodraw.art/about/?utm_source=chatgpt.com)
+I integrated the Ahrefs API to retrieve search data and the OpenAI API to generate illustrations and organize drawing subjects into a two-level category hierarchy.
 
 **Tech:** React, Next.js, OpenAI API, Ahrefs API
 
@@ -22,4 +23,4 @@ I integrated the Ahrefs API to retrieve search data and the OpenAI API to genera
 
 **Collaborator:** Anna Vital — journalism and art curation.
 
-[Explore the project →](https://howtodraw.art/?utm_source=chatgpt.com)
+[Explore the project →](https://howtodraw.art/)

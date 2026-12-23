@@ -1,6 +1,7 @@
 ---
 title: Adioma - The Infographic Generator
 date: "2018-05-28T22:40:32.169Z"
+order: 4
 description: An infographic maker that automates design with templates, timelines, grids, and icons.
 coverImage: ./thumb/cover.jpg
 thumbImage: ./thumb/thumb.jpg

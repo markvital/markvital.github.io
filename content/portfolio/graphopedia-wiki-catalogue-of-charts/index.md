@@ -1,6 +1,7 @@
 ---
 title: Graphopedia - Wiki Catalogue of Graphs And Charts
 date: "2018-08-28T22:40:32.169Z"
+order: 5
 description: A wiki catalogue of graphs and charts with Markdown content, collaborative editing, and multiple browsing views.
 coverImage: ./thumb/cover.jpg
 thumbImage: ./thumb/thumb.jpg

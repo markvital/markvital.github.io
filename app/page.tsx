@@ -10,7 +10,7 @@ export default function Home() {
     <SiteShell full>
       <Bio />
       <p className="mb-10 mt-11 text-center text-xl text-[var(--muted-foreground)]">
-        Recent works
+        Selected Projects
       </p>
       <PortfolioGrid projects={projects} />
     </SiteShell>

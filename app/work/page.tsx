@@ -15,7 +15,7 @@ export default function WorkPage() {
   return (
     <SiteShell full>
       <p className="my-8 text-center text-xl text-[var(--muted-foreground)]">
-        Recent works
+        Selected Projects
       </p>
       <PortfolioGrid projects={projects} />
     </SiteShell>
