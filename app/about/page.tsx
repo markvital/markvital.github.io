@@ -15,7 +15,7 @@ export default function AboutPage() {
         <header className="text-center">
           <h1 className="my-8 text-4xl font-bold">{site.profile.about.title}</h1>
         </header>
-        <div className="space-y-6">
+        <div className="prose-links space-y-6">
           {site.profile.about.paragraphs.map(paragraph => (
             <p key={paragraph} dangerouslySetInnerHTML={{ __html: paragraph }} />
           ))}

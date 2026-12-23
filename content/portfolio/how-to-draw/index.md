@@ -12,13 +12,7 @@ I designed and developed an interactive web application that explores drawing tr
 
 The application offers three ways to explore the dataset — an illustrated grid, a sortable table and an interactive treemap where the size of each element represents its search popularity.
 
-![Illustrated grid of popular drawing subjects](./grid.jpg)
-
 Each drawing subject has a dedicated page featuring historical search trends, geographic distribution, comparisons with related subjects and step-by-step drawing instructions.
-
-![Historical search trends and geographic distribution for drawing a dog](./trends.jpg)
-
-![Step-by-step instructions for drawing a dog](./instructions.jpg)
 
 I integrated the Ahrefs API to retrieve search data and the OpenAI API to generate illustrations and organize drawing subjects into a two-level category hierarchy. [howtodraw.art](https://howtodraw.art/about/?utm_source=chatgpt.com)
 

@@ -65,20 +65,20 @@ a {
   color: inherit;
 }
 
-.prose-markdown a {
+:is(.prose-markdown, .prose-links) a {
   color: var(--accent);
   text-decoration: none;
 }
 
-.prose-markdown a:hover {
+:is(.prose-markdown, .prose-links) a:hover {
   color: var(--accent-active);
 }
 
-.prose-markdown a:active {
+:is(.prose-markdown, .prose-links) a:active {
   color: var(--accent-hover);
 }
 
-.prose-markdown a:visited {
+:is(.prose-markdown, .prose-links) a:visited {
   color: var(--accent-visited);
 }
 

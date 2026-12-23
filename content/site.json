@@ -33,10 +33,15 @@
     "bioSummary": "I'm a full-stack developer and information designer. I build interactive web applications, data visualization tools and digital products using React, TypeScript and Node.js.",
     "about": {
       "title": "About Me",
-      "description": "Mark Vital is an information designer and programmer.",
+      "description": "Mark Vital is a full-stack developer and information designer based in Victoria, British Columbia, Canada.",
       "paragraphs": [
-        "I&apos;m a full stack developer with an eye for user interfaces and a sense of usability. I have worked in large corporations for half of my career and in startups later on. I feel like I have now combined both the professionalism of working on advanced products with the hacker mindset of a startup. I lean toward using open-source frameworks and tools to achieve fast results.",
-        "Besides software development, my passion is information design. Together with <a class=\"text-[var(--accent)]\" href=\"http://twitter.com/annavitals\">@annavital</a>, we created multiple <a class=\"text-[var(--accent)]\" href=\"https://blog.adioma.com\">infographics</a> and a data visualization tool."
+        "I'm a full-stack developer and information designer based in Victoria, British Columbia, Canada.",
+        "I have a background in applied mathematics and over 15 years of combined experience in software development and information design. My work has ranged from enterprise applications and interactive graphics editors to infographics and data visualization tools.",
+        "I work primarily with React, TypeScript, Next.js and Node.js. I particularly enjoy projects that combine engineering with interface design, where the challenge is making complex information easy to understand and interact with.",
+        "Throughout my career, I've worked in both established technology companies and small development teams. I've built and maintained SaaS products, developed interactive applications and contributed to software used by thousands of people.",
+        "Information design has been a long-standing passion of mine. Together with <a href=\"https://annavital.com\">Anna Vital</a>, I've created numerous infographics and developed <a href=\"https://adioma.com\">Adioma</a>, a web-based infographic editor.",
+        "More recently, I've been exploring the intersection of data visualization and artificial intelligence through projects such as <a href=\"https://compareadditives.com?utm_source=chatgpt.com\">CompareAdditives</a> and <a href=\"https://howtodraw.art?utm_source=chatgpt.com\">How to Draw</a>.",
+        "Outside of software development, I enjoy playing Go, exploring mathematics and learning about art and design."
       ],
       "cover": "/about-cover.jpg",
       "coverAlt": "Mark Vital"

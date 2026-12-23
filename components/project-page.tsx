@@ -89,7 +89,7 @@ export function ProjectPage({
       <nav className="mt-8 border-t border-[var(--border)] pt-5">
         {parentHref ? (
           <div className="mb-6 text-center">
-            <Link className="whitespace-nowrap" href={parentHref} title={parentTitle}>
+            <Link href={parentHref} title={parentTitle}>
               Back to {parentTitle}
             </Link>
           </div>
